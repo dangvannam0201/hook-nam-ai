@@ -1,0 +1,20 @@
+# Không đưa video, ảnh, model lên GitHub
+*.mp4
+*.mov
+*.mts
+*.m4v
+*.mkv
+*.wav
+*.mp3
+*.jpg
+*.png
+*.onnx
+*.pt
+*.pth
+*.safetensors
+models/
+HOOK-NAM/
+__pycache__/
+.venv/
+venv/
+.env

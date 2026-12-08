@@ -1,0 +1,28 @@
+# Cấu hình Hook Nam AI — sửa đường dẫn ở đây nếu khác máy
+nguon_video: "D:/VIDEO REVIEW BDS"      # CHỈ ĐỌC, không bao giờ ghi vào đây
+thu_muc_lam_viec: "D:/HOOK-NAM"
+
+quet:
+  duoi_file: [".mp4", ".mov", ".mts", ".m4v", ".mkv"]
+  bo_qua_ten_chua: ["flycam", "fly", "dji_fly", "gopro", "action", "dlog", "d-log"]  # tên file/thư mục có các chữ này thì bỏ qua
+  khung_hinh_moi_giay: 4          # số khung hình phân tích mỗi giây
+  do_dai_toi_thieu: 5.0           # giây
+  do_dai_toi_da: 15.0             # giây
+  lech_ngang_toi_da: 25           # độ (yaw)
+  cui_ngua_toi_da: 20             # độ (pitch)
+  mat_cao_toi_thieu: 0.12         # tỷ lệ chiều cao mặt / chiều cao khung
+  do_giong_toi_thieu: 0.45        # cosine similarity với mặt mẫu của Nam
+  do_sang_toi_thieu: 60           # độ sáng trung bình vùng mặt (0–255)
+  cho_phep_hong: 0.5              # giây khung xấu liên tiếp vẫn coi là liền đoạn
+
+xuat:
+  crf: 16                         # chất lượng cao, KHÔNG chỉnh màu/ánh sáng
+  preset: "veryfast"
+
+duyet:
+  cong: 8765                      # trang duyệt: http://<IP-PC>:8765
+
+telegram:
+  # đặt trong biến môi trường, không ghi token vào file:
+  # HOOKNAM_TG_TOKEN, HOOKNAM_TG_CHAT
+  bat: true
